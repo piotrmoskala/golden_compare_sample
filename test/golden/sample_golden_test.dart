@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_compare_sample/sample_golden_card.dart';
 import 'package:golden_toolkit/golden_toolkit.dart';
+import 'package:snaptest/snaptest.dart';
 
 void main() {
   testGoldens('sample golden stays consistent across machines', (tester) async {
@@ -19,6 +20,6 @@ void main() {
       surfaceSize: const Size(900, 700),
     );
 
-    await screenMatchesGolden(tester, 'sample_golden_card');
+    await snap(matchToGolden: true, name: 'sample_golden_card');
   });
 }

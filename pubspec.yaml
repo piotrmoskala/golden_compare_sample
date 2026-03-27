@@ -15,6 +15,7 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   golden_toolkit: ^0.15.0
+  snaptest: ^0.3.0
 
 flutter:
   uses-material-design: true
